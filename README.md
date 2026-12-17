@@ -25,6 +25,8 @@ publica en PDF en <https://escuelapolitecnica.uah.es/es/estudiantes/horarios/>.
     PDF local y fecha de aprobación de la guía.
   - `profesores.csv` (local, no versionado) – una fila por profesor: puesto, categoría, departamento, área, correo, web, ficha y asignaturas
     (las del plan procesado y todas las que lista su ficha en la UAH).
+  - `ud_telematica_2c.csv` (local, no versionado) – asignaturas y alumnos de la Unidad Docente de Ingeniería Telemática en el 2.º cuatrimestre, con los
+    grupos del horario y las clases fusionadas (`clase`). Lo consume `scripts/espacios_ud.py`, que escribe en `salida/` sus problemas de espacios.
   - `codigos.csv` – código ↔ nombre ↔ sigla de titulación; lo genera `extraer_guias.py` y lo consume `extraer_horarios.py`.
 
 ## Modelo de datos
