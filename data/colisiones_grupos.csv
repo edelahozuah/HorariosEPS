@@ -1,0 +1,148 @@
+titulacion,curso,semestre,grupo_horario,semana,dia,franja,asignatura_1,grupo_1,aula_1,nota_1,asignatura_2,grupo_2,aula_2,nota_2,optativa,fichero
+GIST,4,1,4B,,Martes,15:00-16:55,PROGRAMACIÓN VISUAL,4D,EL5,,RADIODETERMINACION Y RADAR,4B,SL7,,sí,Semestre1-GIST-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Lunes,15:00-16:55,COMUN. ÓPTICAS,4A,EA6,,PROG. AVANZADA,4A,EA8,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Lunes,15:00-16:55,COMUN. ÓPTICAS,4A,EA6,,Sistemas Electrónicos Para Comunicaciones,4A1,OL8,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Lunes,15:00-16:55,COMUN. ÓPTICAS,4A,EA6,,Visión Artificial,4A1,OL5,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Lunes,15:00-16:55,PROG. AVANZADA,4A,EA8,,Sistemas Electrónicos Para Comunicaciones,4A1,OL8,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Lunes,15:00-16:55,PROG. AVANZADA,4A,EA8,,Visión Artificial,4A1,OL5,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Lunes,15:00-16:55,Sistemas Electrónicos Para Comunicaciones,4A1,OL8,,Visión Artificial,4A1,OL5,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Lunes,17:00-18:55,Instrum. Electrónica,4A1,OL2,,Prog. Avanzada,4A1,EL4,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Lunes,17:00-18:55,Instrum. Electrónica,4A1,OL2,,RAD. Y RADIOCOMUNICACIÓN,4A,EA6,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Lunes,17:00-18:55,Prog. Avanzada,4A1,EL4,,RAD. Y RADIOCOMUNICACIÓN,4A,EA6,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Martes,15:00-16:55,CONMUTACIÓN,4A,EA8,,PROG. VISUAL,4D,EL5,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Martes,15:00-16:55,CONMUTACIÓN,4A,EA8,,Visión Artificial,4A2,OL5,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Miércoles,15:00-16:55,INSTRUM. ELECTRÓNICA,4A,EA8,,Radiación Y Radiocomunicación,4A1,PL14,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Miércoles,17:00-18:55,Comunicaciones Ópticas,4A1,SL3,,SISTEMAS ELECTRÓNICOS PARA COMUNICACIONES,4A,OL7,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Jueves,15:00-16:55,SISTEMAS ELECTRÓNICOS DIGITALES AVANZADOS,4A,SA4,,Vision Artificial,4A2,OL5,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Viernes,15:00-16:55,CIRCUITOS DE COMUNICACIÓN,4A,EA8,,ELECT. DE POTENCIA,4A,SA4,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Viernes,15:00-16:55,CIRCUITOS DE COMUNICACIÓN,4A,EA8,,SERVICIOS TELEMÁTICOS,4A,EA7,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Viernes,15:00-16:55,CIRCUITOS DE COMUNICACIÓN,4A,EA8,,Visión Artificial,4A1,OL5,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Viernes,15:00-16:55,ELECT. DE POTENCIA,4A,SA4,,SERVICIOS TELEMÁTICOS,4A,EA7,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Viernes,15:00-16:55,ELECT. DE POTENCIA,4A,SA4,,Visión Artificial,4A1,OL5,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Viernes,15:00-16:55,SERVICIOS TELEMÁTICOS,4A,EA7,,Visión Artificial,4A1,OL5,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+GITT,4,1,4A,,Viernes,17:00-18:55,Circuitos De Comunicación,4A1,SL5,,Servicios Telematicos,4A1,EL10,,sí,Semestre1-GITT-tercero-cuarto.pdf p.3
+TRV,1,1,1T,,Martes,15:00-17:55,LABORATORIO DE QUÍMICA PARA INGENIEROS,1T,LabQ,(*),"TRABAJO EN EQUIPO, PRESENTACIÓN Y DEBATE",1T,,(*) -A (Pabellón GALA Sala 7),sí,Semestre1Transversales.pdf p.2
+TRV,1,1,1T,,Jueves,17:00-18:55,LABORATORIO DE QUÍMICA PARA INGENIEROS,1T,LabQ,(*),BÚSQUEDA Y GESTIÓN DE LA INFORMACIÓN Y RECURSOS MULTIMEDIA (1C),1T,EA6,(*),sí,Semestre1Transversales.pdf p.2
+TRV,1,1,1T,,Viernes,10:00-11:55,CAPACITACIÓN EN EL USO DE LAS TIC (1C),1T,NL8,,"AULA DE VINO: VITICULTURA, ENOLOGÍA Y MARIDAJE",1T,SA2,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,CAPACITACIÓN EN EL USO DE LAS TIC (1C),1T,NL8,,EVOLUCIÓN HISTÓRICA DE LA INGENIERÍA,1T,OA1,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,CAPACITACIÓN EN EL USO DE LAS TIC (1C),1T,NL8,,Herramientas Para Ingeniería De Simulación,1T-A1,OL11,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,CAPACITACIÓN EN EL USO DE LAS TIC (1C),1T,NL8,,Herramientas Para Ingeniería De Simulación,1T-A2,OA6,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,CAPACITACIÓN EN EL USO DE LAS TIC (1C),1T,NL8,,E (PL21) ROBÓTICA PARA TODOS,1T,OL2,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,CAPACITACIÓN EN EL USO DE LAS TIC (1C),1T,NL8,,Simulation Engineering Tools,1T,,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,CAPACITACIÓN EN EL USO DE LAS TIC (1C),1T,NL8,,TECNOLOGÍAS APLICADAS A LA AYUDA A LA DISCAPACIDAD,1T,OL7,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,CAPACITACIÓN EN EL USO DE LAS TIC (1C),1T,NL8,,TECNOLOGÍAS PARA LA SOCIEDAD DIGITAL,1T,EA5,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,"AULA DE VINO: VITICULTURA, ENOLOGÍA Y MARIDAJE",1T,SA2,,EVOLUCIÓN HISTÓRICA DE LA INGENIERÍA,1T,OA1,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,"AULA DE VINO: VITICULTURA, ENOLOGÍA Y MARIDAJE",1T,SA2,,Herramientas Para Ingeniería De Simulación,1T-A1,OL11,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,"AULA DE VINO: VITICULTURA, ENOLOGÍA Y MARIDAJE",1T,SA2,,Herramientas Para Ingeniería De Simulación,1T-A2,OA6,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,"AULA DE VINO: VITICULTURA, ENOLOGÍA Y MARIDAJE",1T,SA2,,E (PL21) ROBÓTICA PARA TODOS,1T,OL2,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,"AULA DE VINO: VITICULTURA, ENOLOGÍA Y MARIDAJE",1T,SA2,,Simulation Engineering Tools,1T,,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-13:55,"AULA DE VINO: VITICULTURA, ENOLOGÍA Y MARIDAJE",1T,SA2,,TECNOLOGÍAS APLICADAS A LA AYUDA A LA DISCAPACIDAD,1T,OL7,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-13:55,"AULA DE VINO: VITICULTURA, ENOLOGÍA Y MARIDAJE",1T,SA2,,TECNOLOGÍAS PARA LA SOCIEDAD DIGITAL,1T,EA5,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,12:00-13:55,"AULA DE VINO: VITICULTURA, ENOLOGÍA Y MARIDAJE",1T,SA2,,E (PL21) Robótica Para Todos,1T-A1,OL2,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,12:00-13:55,"AULA DE VINO: VITICULTURA, ENOLOGÍA Y MARIDAJE",1T,SA2,,Robótica Para Todos,1T-A2,OL7,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,EVOLUCIÓN HISTÓRICA DE LA INGENIERÍA,1T,OA1,,Herramientas Para Ingeniería De Simulación,1T-A1,OL11,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,EVOLUCIÓN HISTÓRICA DE LA INGENIERÍA,1T,OA1,,Herramientas Para Ingeniería De Simulación,1T-A2,OA6,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,EVOLUCIÓN HISTÓRICA DE LA INGENIERÍA,1T,OA1,,E (PL21) ROBÓTICA PARA TODOS,1T,OL2,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,EVOLUCIÓN HISTÓRICA DE LA INGENIERÍA,1T,OA1,,Simulation Engineering Tools,1T,,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,EVOLUCIÓN HISTÓRICA DE LA INGENIERÍA,1T,OA1,,TECNOLOGÍAS APLICADAS A LA AYUDA A LA DISCAPACIDAD,1T,OL7,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,EVOLUCIÓN HISTÓRICA DE LA INGENIERÍA,1T,OA1,,TECNOLOGÍAS PARA LA SOCIEDAD DIGITAL,1T,EA5,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,12:00-12:55,EVOLUCIÓN HISTÓRICA DE LA INGENIERÍA,1T,OA1,,E (PL21) Robótica Para Todos,1T-A1,OL2,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,12:00-12:55,EVOLUCIÓN HISTÓRICA DE LA INGENIERÍA,1T,OA1,,Robótica Para Todos,1T-A2,OL7,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,Herramientas Para Ingeniería De Simulación,1T-A1,OL11,,E (PL21) ROBÓTICA PARA TODOS,1T,OL2,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,Herramientas Para Ingeniería De Simulación,1T-A1,OL11,,Simulation Engineering Tools,1T,,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,Herramientas Para Ingeniería De Simulación,1T-A1,OL11,,TECNOLOGÍAS APLICADAS A LA AYUDA A LA DISCAPACIDAD,1T,OL7,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,Herramientas Para Ingeniería De Simulación,1T-A1,OL11,,TECNOLOGÍAS PARA LA SOCIEDAD DIGITAL,1T,EA5,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,12:00-12:55,Herramientas Para Ingeniería De Simulación,1T-A1,OL11,,E (PL21) Robótica Para Todos,1T-A1,OL2,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,Herramientas Para Ingeniería De Simulación,1T-A2,OA6,,E (PL21) ROBÓTICA PARA TODOS,1T,OL2,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,Herramientas Para Ingeniería De Simulación,1T-A2,OA6,,Simulation Engineering Tools,1T,,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,Herramientas Para Ingeniería De Simulación,1T-A2,OA6,,TECNOLOGÍAS APLICADAS A LA AYUDA A LA DISCAPACIDAD,1T,OL7,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,Herramientas Para Ingeniería De Simulación,1T-A2,OA6,,TECNOLOGÍAS PARA LA SOCIEDAD DIGITAL,1T,EA5,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,12:00-12:55,Herramientas Para Ingeniería De Simulación,1T-A2,OA6,,Robótica Para Todos,1T-A2,OL7,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,E (PL21) ROBÓTICA PARA TODOS,1T,OL2,,Simulation Engineering Tools,1T,,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,E (PL21) ROBÓTICA PARA TODOS,1T,OL2,,TECNOLOGÍAS APLICADAS A LA AYUDA A LA DISCAPACIDAD,1T,OL7,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-11:55,E (PL21) ROBÓTICA PARA TODOS,1T,OL2,,TECNOLOGÍAS PARA LA SOCIEDAD DIGITAL,1T,EA5,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,Simulation Engineering Tools,1T,,,TECNOLOGÍAS APLICADAS A LA AYUDA A LA DISCAPACIDAD,1T,OL7,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-12:55,Simulation Engineering Tools,1T,,,TECNOLOGÍAS PARA LA SOCIEDAD DIGITAL,1T,EA5,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,12:00-12:55,Simulation Engineering Tools,1T,,,E (PL21) Robótica Para Todos,1T-A1,OL2,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,12:00-12:55,Simulation Engineering Tools,1T,,,Robótica Para Todos,1T-A2,OL7,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,10:00-13:55,TECNOLOGÍAS APLICADAS A LA AYUDA A LA DISCAPACIDAD,1T,OL7,,TECNOLOGÍAS PARA LA SOCIEDAD DIGITAL,1T,EA5,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,12:00-13:55,TECNOLOGÍAS APLICADAS A LA AYUDA A LA DISCAPACIDAD,1T,OL7,,E (PL21) Robótica Para Todos,1T-A1,OL2,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,12:00-13:55,TECNOLOGÍAS APLICADAS A LA AYUDA A LA DISCAPACIDAD,1T,OL7,,Robótica Para Todos,1T-A2,OL7,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,12:00-13:55,TECNOLOGÍAS PARA LA SOCIEDAD DIGITAL,1T,EA5,,E (PL21) Robótica Para Todos,1T-A1,OL2,,sí,Semestre1Transversales.pdf p.1
+TRV,1,1,1T,,Viernes,12:00-13:55,TECNOLOGÍAS PARA LA SOCIEDAD DIGITAL,1T,EA5,,Robótica Para Todos,1T-A2,OL7,,sí,Semestre1Transversales.pdf p.1
+GIC,4,1,4A,,Miércoles,10:00-11:55,"APLICACIONES DEL SOFT- COMPUTING EN ENERGÍA, VOZ E IMAGEN",4A,OA6,,INTELIGENCIA ARTIFICIAL GENERATIVA CON GRANDES MODELOS DE LENGUAJE,4A,NA3,,sí,Semestre1_GIC.pdf p.8
+GIC,4,1,4A,,Miércoles,10:00-11:55,"APLICACIONES DEL SOFT- COMPUTING EN ENERGÍA, VOZ E IMAGEN",4A,OA6,,Sist. Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,sí,Semestre1_GIC.pdf p.8
+GIC,4,1,4A,,Miércoles,10:00-11:55,"APLICACIONES DEL SOFT- COMPUTING EN ENERGÍA, VOZ E IMAGEN",4A,OA6,,SIST. CONTROL INTELIGENTE,4A,NA8,,sí,Semestre1_GIC.pdf p.8
+GIC,4,1,4A,,Miércoles,10:00-11:55,INTELIGENCIA ARTIFICIAL GENERATIVA CON GRANDES MODELOS DE LENGUAJE,4A,NA3,,Sist. Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,sí,Semestre1_GIC.pdf p.8
+GIC,4,1,4A,,Miércoles,10:00-11:55,INTELIGENCIA ARTIFICIAL GENERATIVA CON GRANDES MODELOS DE LENGUAJE,4A,NA3,,SIST. CONTROL INTELIGENTE,4A,NA8,,sí,Semestre1_GIC.pdf p.8
+GIC,4,1,4A,,Miércoles,10:00-11:55,Sist. Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,SIST. CONTROL INTELIGENTE,4A,NA8,,sí,Semestre1_GIC.pdf p.8
+GIC,4,1,4A,,Miércoles,12:00-13:55,Sist. Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,"Aplicaciones Del Soft-Computing En Energía, Voz E Imagen",4A1,OA6,,sí,Semestre1_GIC.pdf p.8
+GIC,4,1,4A,,Miércoles,12:00-13:55,Sist. Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,Intelig- Artificial Generativa con Grandes Modelos de Lenguaje,4A1,NA3,,sí,Semestre1_GIC.pdf p.8
+GIC,4,1,4A,,Miércoles,12:00-13:55,"Aplicaciones Del Soft-Computing En Energía, Voz E Imagen",4A1,OA6,,Intelig- Artificial Generativa con Grandes Modelos de Lenguaje,4A1,NA3,,sí,Semestre1_GIC.pdf p.8
+GIC,4,1,4A,,Jueves,10:00-11:55,Arquitectura Y Diseño De Sistemas Web Y C/S,4A1,NL11,,SISTEMAS DE CONTROL PARA ROBOTS,4A,NA8,,sí,Semestre1_GIC.pdf p.8
+GIC,4,1,4A,,Jueves,10:00-11:55,Arquitectura Y Diseño De Sistemas Web Y C/S,4A2,lab,,SISTEMAS DE CONTROL PARA ROBOTS,4A,NA8,,sí,Semestre1_GIC.pdf p.8
+GII,4,1,4A,,Miércoles,10:00-11:55,"APLICACIONES DEL SOFT- COMPUTING EN ENERGÍA, VOZ E IMAGEN",4A,OA6,,INTELIGENCIA ARTIFICIAL GENERATIVA CON GRANDES MODELOS DE LENGUAJE,4A,NA3,,sí,Semestre1_GII.pdf p.9
+GII,4,1,4A,,Miércoles,10:00-11:55,"APLICACIONES DEL SOFT- COMPUTING EN ENERGÍA, VOZ E IMAGEN",4A,OA6,,Sist. Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,sí,Semestre1_GII.pdf p.9
+GII,4,1,4A,,Miércoles,10:00-11:55,INTELIGENCIA ARTIFICIAL GENERATIVA CON GRANDES MODELOS DE LENGUAJE,4A,NA3,,Sist. Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,sí,Semestre1_GII.pdf p.9
+GII,4,1,4A,,Miércoles,12:00-13:55,Sist. Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,"Aplicaciones Del Soft-Computing En Energía, Voz E Imagen",4A1,OA6,,sí,Semestre1_GII.pdf p.9
+GII,4,1,4A,,Miércoles,12:00-13:55,Sist. Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,Intelig- Artificial Generativa con Grandes Modelos de Lenguaje,4A1,NA3,,sí,Semestre1_GII.pdf p.9
+GII,4,1,4A,,Miércoles,12:00-13:55,"Aplicaciones Del Soft-Computing En Energía, Voz E Imagen",4A1,OA6,,Intelig- Artificial Generativa con Grandes Modelos de Lenguaje,4A1,NA3,,sí,Semestre1_GII.pdf p.9
+GII,4,1,4A,,Jueves,10:00-11:55,Arquitectura Y Diseño De Sistemas Web Y C/S,4A1,NL11,,SISTEMAS DE CONTROL PARA ROBOTS,4A,NA8,,sí,Semestre1_GII.pdf p.9
+GII,4,1,4A,,Jueves,10:00-11:55,Arquitectura Y Diseño De Sistemas Web Y C/S,4A2,lab,,SISTEMAS DE CONTROL PARA ROBOTS,4A,NA8,,sí,Semestre1_GII.pdf p.9
+GII,4,1,4A,,Viernes,10:00-11:55,FUNDAMENTOS DE LA CIENCIA DE DATOS,4A,SA4,,Sistemas Audiovisuales Y Aplicaciones Multimedia,4A2,SL7,,sí,Semestre1_GII.pdf p.9
+GII,4,1,4A,,Viernes,12:00-13:55,Sistemas Audiovisuales Y Aplicaciones Multimedia,4A2,SL7,,Fundamentos De La Ciencia De Datos,4A2,NL4,,sí,Semestre1_GII.pdf p.9
+GISI,4,1,4A,,Martes,15:00-15:55,Patrones Software,4A1,NA2,,Sistemas De Vision Artificial,4A1,OL5,,sí,Semestre1_GISI.pdf p.8
+GISI,4,1,4A,,Martes,16:00-16:55,Patrones Software,4A1,NA2,,Sistemas De Vision Artificial,4A1,,´(OL5),sí,Semestre1_GISI.pdf p.8
+GISI,4,1,4A,,Miércoles,10:00-11:55,"APLICACIONES DEL SOFT- COMPUTING EN ENERGÍA, VOZ E IMAGEN",4A,OA6,,INTELIGENCIA ARTIFICIAL GENERATIVA CON GRANDES MODELOS DE LENGUAJE,4A,NA3,,sí,Semestre1_GISI.pdf p.7
+GISI,4,1,4A,,Miércoles,10:00-11:55,"APLICACIONES DEL SOFT- COMPUTING EN ENERGÍA, VOZ E IMAGEN",4A,OA6,,Sistemas Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,sí,Semestre1_GISI.pdf p.7
+GISI,4,1,4A,,Miércoles,10:00-11:55,"APLICACIONES DEL SOFT- COMPUTING EN ENERGÍA, VOZ E IMAGEN",4A,OA6,,SISTEMAS DE CONTROL INTELIGENTE,4A,NA8,,sí,Semestre1_GISI.pdf p.7
+GISI,4,1,4A,,Miércoles,10:00-11:55,INTELIGENCIA ARTIFICIAL GENERATIVA CON GRANDES MODELOS DE LENGUAJE,4A,NA3,,Sistemas Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,sí,Semestre1_GISI.pdf p.7
+GISI,4,1,4A,,Miércoles,10:00-11:55,INTELIGENCIA ARTIFICIAL GENERATIVA CON GRANDES MODELOS DE LENGUAJE,4A,NA3,,SISTEMAS DE CONTROL INTELIGENTE,4A,NA8,,sí,Semestre1_GISI.pdf p.7
+GISI,4,1,4A,,Miércoles,10:00-11:55,Sistemas Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,SISTEMAS DE CONTROL INTELIGENTE,4A,NA8,,sí,Semestre1_GISI.pdf p.7
+GISI,4,1,4A,,Miércoles,12:00-13:55,Sistemas Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,"Aplicaciones Del Soft-Computing En Energía, Voz E Imagen",4A1,OA6,,sí,Semestre1_GISI.pdf p.7
+GISI,4,1,4A,,Miércoles,12:00-13:55,Sistemas Audiovisuales Y Aplicaciones Multimedia,4A1,SL7,,Intelig- Artificial Generativa con Grandes Modelos de Lenguaje,4A1,NA3,,sí,Semestre1_GISI.pdf p.7
+GISI,4,1,4A,,Miércoles,12:00-13:55,"Aplicaciones Del Soft-Computing En Energía, Voz E Imagen",4A1,OA6,,Intelig- Artificial Generativa con Grandes Modelos de Lenguaje,4A1,NA3,,sí,Semestre1_GISI.pdf p.7
+GISI,4,1,4A,,Jueves,10:00-11:55,Arquitectura Y Diseño De Sistemas Web Y C/S,4A1,NL11,,SISTEMAS DE CONTROL PARA ROBOTS,4A,NA8,,sí,Semestre1_GISI.pdf p.7
+GISI,4,1,4A,,Jueves,10:00-11:55,Arquitectura Y Diseño De Sistemas Web Y C/S,4A2,lab,,SISTEMAS DE CONTROL PARA ROBOTS,4A,NA8,,sí,Semestre1_GISI.pdf p.7
+GITI,3,1,3A,,Miércoles,10:00-11:55,SISTEMAS DE PRODUCCIÓN INDUSTRIAL,3A,OA1,,Tecnología Eléctrica I,3A2,PL13,,no,Semestre1_GITI.pdf p.3
+GIEC,4,2,4C,,Jueves,15:00-16:55,COMUNICACIONES MÓVILES,4C,SA8,,SIST. INTELIGENTES Y SOSTENIBLES DE NUEVA GENERACIÓN,4C,SL10,,sí,Semestre2-GIEC-tercero-cuarto.pdf p.2
+GIEC,4,2,4C,,Jueves,17:00-18:55,Comunicaciones Móviles,4C1,SL9,,Sist. Inteligentes Y Sostenibles De Nueva Generación,4C1,SL10,,sí,Semestre2-GIEC-tercero-cuarto.pdf p.2
+GIT,4,2,4D,,Jueves,15:00-16:55,COMUNICACIONES MÓVILES,4D,SA8,,SIST. INTELIG. Y SOST. DE NUEVA GENERACIÓN,4D,SL10,,sí,Semestre2-GIT-tercero-cuarto.pdf p.3
+GIT,4,2,4D,,Jueves,17:00-18:55,Comunicaciones Móviles,4D1,SL9,,Sist. Intelig. Y Sost. De Nueva Generación,4D1,SL10,,sí,Semestre2-GIT-tercero-cuarto.pdf p.3
+GITI,4,2,4A,,Lunes,15:00-18:55,AUTOMÓVILES Y FERROCARRILES,4A,OA6,,DESARROLLO DE APLICACIONES PARA SIST. INDUST.,4A,SA5B,,sí,Semestre2-GITI.pdf p.4
+GITI,4,2,4A,,Martes,15:00-18:55,DISEÑO MECÁNICO AVANZADO,4A,OA5,,ELECTRÓNICA PARA SISTEMAS INTELIGENTES INDUST.,4A,OL7,,sí,Semestre2-GITI.pdf p.4
+GITI,4,2,4A,,Martes,15:00-18:55,DISEÑO MECÁNICO AVANZADO,4A,OA5,,TRACCIÓN ELÉCTRICA Y VEHÍCULOS ELÉCTRICOS,4A,EA5,,sí,Semestre2-GITI.pdf p.4
+GITI,4,2,4A,,Martes,15:00-18:55,ELECTRÓNICA PARA SISTEMAS INTELIGENTES INDUST.,4A,OL7,,TRACCIÓN ELÉCTRICA Y VEHÍCULOS ELÉCTRICOS,4A,EA5,,sí,Semestre2-GITI.pdf p.4
+GITI,4,2,4A,,Miércoles,15:00-16:55,ACÚSTICA Y VIBRACIONES,4A,OA5/NA6,,BIG DATA EN ENERGÍA,4A,EA6,,sí,Semestre2-GITI.pdf p.4
+GITI,4,2,4A,,Miércoles,15:00-18:55,ACÚSTICA Y VIBRACIONES,4A,OA5/NA6,,EXP. EN ING. QUIMICA Y AMBIENTAL,4A,SA5B,,sí,Semestre2-GITI.pdf p.4
+GITI,4,2,4A,,Miércoles,17:00-18:55,ACÚSTICA Y VIBRACIONES,4A,OA5/NA6,,SISTEMAS HÍBRIDOS DE ENERGÍA ELÉCTRICA,4A,EA6,,sí,Semestre2-GITI.pdf p.4
+GITI,4,2,4A,,Miércoles,15:00-16:55,BIG DATA EN ENERGÍA,4A,EA6,,EXP. EN ING. QUIMICA Y AMBIENTAL,4A,SA5B,,sí,Semestre2-GITI.pdf p.4
+GITI,4,2,4A,,Miércoles,17:00-18:55,EXP. EN ING. QUIMICA Y AMBIENTAL,4A,SA5B,,SISTEMAS HÍBRIDOS DE ENERGÍA ELÉCTRICA,4A,EA6,,sí,Semestre2-GITI.pdf p.4
+GITI,4,2,4A,,Jueves,15:00-16:55,BIG DATA EN ENERGÍA,4A,NA3,,MOVILIDAD INTELIGENTE EN ENTORNOS INDUSTRIALES,4A,PL21,,sí,Semestre2-GITI.pdf p.4
+GITI,4,2,4A,,Jueves,15:00-16:55,BIG DATA EN ENERGÍA,4A,NA3,,SIMULACIÓN Y OPTIMIZACIÓN DE PROCESOS QUÍMICOS,4A,--,,sí,Semestre2-GITI.pdf p.4
+GITI,4,2,4A,,Jueves,15:00-18:55,MOVILIDAD INTELIGENTE EN ENTORNOS INDUSTRIALES,4A,PL21,,SIMULACIÓN Y OPTIMIZACIÓN DE PROCESOS QUÍMICOS,4A,--,,sí,Semestre2-GITI.pdf p.4
+GITI,4,2,4A,,Jueves,17:00-18:55,MOVILIDAD INTELIGENTE EN ENTORNOS INDUSTRIALES,4A,PL21,,SISTEMAS HÍBRIDOS DE ENERGÍA ELÉCTRICA,4A,NA3,,sí,Semestre2-GITI.pdf p.4
+GITI,4,2,4A,,Jueves,17:00-18:55,SIMULACIÓN Y OPTIMIZACIÓN DE PROCESOS QUÍMICOS,4A,--,,SISTEMAS HÍBRIDOS DE ENERGÍA ELÉCTRICA,4A,NA3,,sí,Semestre2-GITI.pdf p.4
+GITT,4,2,4A,,Martes,15:00-16:55,Control Electrónico,4A1,OL1,,INGENIERÍA DE TRÁFICO,4A,EA3,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Martes,15:00-16:55,Control Electrónico,4A1,OL1,,SISTEMAS DE TELECOMUNICACIÓN,4A,EA6,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Martes,15:00-16:55,INGENIERÍA DE TRÁFICO,4A,EA3,,SISTEMAS DE TELECOMUNICACIÓN,4A,EA6,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Martes,17:00-18:55,CONTROL ELECTRÓNICO,4A,OL1,,Ingeniería De Tráfico,4A1,EL11,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Martes,17:00-18:55,CONTROL ELECTRÓNICO,4A,OL1,,Sistemas De Telecomunicación,4A1,EA6,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Martes,17:00-18:55,Ingeniería De Tráfico,4A1,EL11,,Sistemas De Telecomunicación,4A1,EA6,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Jueves,15:00-16:55,COMUNICACIONES MÓVILES,4A,SA8,,"LAB. DE REDES, SISTEMAS Y SERVICIOS",4A,EL11,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Jueves,15:00-16:55,COMUNICACIONES MÓVILES,4A,SA8,,SIST. INTELIGENTES Y SOSTENIBLES DE NUEVA GENERACIÓN,4A,SL10,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Jueves,15:00-16:55,COMUNICACIONES MÓVILES,4A,SA8,,TECNOLOGÍA ELECTRÓNICA,4A,SA1,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Jueves,15:00-16:55,"LAB. DE REDES, SISTEMAS Y SERVICIOS",4A,EL11,,SIST. INTELIGENTES Y SOSTENIBLES DE NUEVA GENERACIÓN,4A,SL10,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Jueves,15:00-16:55,"LAB. DE REDES, SISTEMAS Y SERVICIOS",4A,EL11,,TECNOLOGÍA ELECTRÓNICA,4A,SA1,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Jueves,15:00-16:55,SIST. INTELIGENTES Y SOSTENIBLES DE NUEVA GENERACIÓN,4A,SL10,,TECNOLOGÍA ELECTRÓNICA,4A,SA1,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Jueves,17:00-18:55,Comunicaciones Móviles,4A1,SL9,,"Lab. De Redes, Sistemas Y Servicios",4A1,EL11,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Jueves,17:00-18:55,Comunicaciones Móviles,4A1,SL9,,Sist. Inteligentes Y Sostenibles De Nueva Generación,4A1,SL10,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Jueves,17:00-18:55,Comunicaciones Móviles,4A1,SL9,,Tecnología Electrónica,4A1,OL10,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Jueves,17:00-18:55,"Lab. De Redes, Sistemas Y Servicios",4A1,EL11,,Sist. Inteligentes Y Sostenibles De Nueva Generación,4A1,SL10,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Jueves,17:00-18:55,"Lab. De Redes, Sistemas Y Servicios",4A1,EL11,,Tecnología Electrónica,4A1,OL10,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GITT,4,2,4A,,Jueves,17:00-18:55,Sist. Inteligentes Y Sostenibles De Nueva Generación,4A1,SL10,,Tecnología Electrónica,4A1,OL10,,sí,Semestre2-GITT-tercero-cuarto.pdf p.2
+GIECAI,4,2,4G,,Miércoles,10:00-11:55,CONTROL INTELIGENTE,4A,OA7,,TECNOLOGÍA ELECTRÓNICA,3C,SA6,(GIEC),sí,Semestre2_GIECAI.pdf p.5
+TRV,1,2,2T,,Martes,17:00-17:55,MERCADO LABORAL Y ENTORNO PROFESIONAL TIC,2T,EA7,,TECNOLOGÍA MUSICAL,2T,SL7,,sí,Semestre2_TRV_26-27.pdf p.1
+TRV,1,2,2T,,Jueves,17:00-18:55,TECN. VIDEOJUEGOS,2T,EA7,,TECN. MUSICAL,2T,SL7,,sí,Semestre2_TRV_26-27.pdf p.2
+TRV,1,2,2T,,Jueves,19:00-20:55,Tecn. Videojuegos,2T-B2,EL6,,Tecnología Musical,2T-B2,SL7,,sí,Semestre2_TRV_26-27.pdf p.2
+TRV,1,2,2T,,Viernes,08:00-10:55,CAPACITACIÓN EN EL USO DE LAS TIC (2C),2T,NL8,,FUNDAMENTOS DE BIOINGENIERÍA,2T,OA3,,sí,Semestre2_TRV_26-27.pdf p.1
